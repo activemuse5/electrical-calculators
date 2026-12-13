@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZJWC6DHDZ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZJWC6DHDZ5');
+</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="author" content="Janmesh Kumar">
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>Electrical Calculators — Voltage Drop, Wire Size, Amps to Watts (Free)</title>
+<meta name="description" content="Free electrical calculators: voltage drop, wire size by amps and distance, amps to watts, Ohm's law, three-phase power and breaker sizing with NEC tables." />
+<link rel="canonical" href="https://activemuse5.github.io/electrical-calculators/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Electrical Calculators — Voltage Drop, Wire Size, Amps to Watts (Free)" />
+<meta property="og:description" content="Free electrical calculators: voltage drop, wire size, amps to watts, Ohm's law, three-phase power and breaker sizing." />
+<meta property="og:url" content="https://activemuse5.github.io/electrical-calculators/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Electrical Calculators — Voltage Drop, Wire Size, Amps to Watts (Free)" />
+<meta name="twitter:description" content="Free electrical calculators: voltage drop, wire size, amps to watts, Ohm's law, three-phase power and breaker sizing." />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4967536462781212" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Electrical Calculators",
+      "url": "https://activemuse5.github.io/electrical-calculators/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Free electrical calculators: voltage drop, wire size by amps and distance, amps to watts, Ohm's law, three-phase power and breaker sizing with NEC tables."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How do I calculate voltage drop?", "acceptedAnswer": { "@type": "Answer", "text": "For a single-phase circuit, VD = 2 × K × I × L ÷ CM, where K is 12.9 for copper or 21.2 for aluminum, I is the load in amps, L is the one-way length in feet and CM is the conductor area in circular mils from NEC Chapter 9 Table 8. Example: 16 A over 75 ft of 12 AWG copper (6,530 CM) on 120 V drops 4.74 V, or 3.95%. Use Tool 1 with your own run." } },
+        { "@type": "Question", "name": "What size wire do I need for 40 amps?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on distance and whether the load is continuous. A 40 A continuous load needs a 50 A design current (125% rule), so copper must have at least 50 A ampacity in NEC Table 310.16 (75 °C column) — that is 8 AWG. Over 100 ft at 240 V, 8 AWG also keeps voltage drop to 6.25 V (2.60%), inside the 3% recommendation. Use Tool 2 with your amps and distance." } },
+        { "@type": "Question", "name": "How many amps is 1,500 watts?", "acceptedAnswer": { "@type": "Answer", "text": "Amps = watts ÷ (volts × power factor) for single-phase. A 1,500 W heater on 120 V at power factor 1 draws 12.5 A. The same 1,500 W on 240 V draws 6.25 A. Use Tool 3 for DC, single-phase or three-phase." } },
+        { "@type": "Question", "name": "What is Ohm's law?", "acceptedAnswer": { "@type": "Answer", "text": "V = I × R: voltage equals current times resistance. Rearranged, I = V ÷ R and R = V ÷ I, and power P = V × I. A 120 V heater drawing 12.5 A has 9.6 ohms of resistance and uses 1,500 W. Tool 4 solves any two values from the other two." } },
+        { "@type": "Question", "name": "How do I calculate three-phase power?", "acceptedAnswer": { "@type": "Answer", "text": "Real power P = 1.732 × line-to-line volts × line amps × power factor. A 480 V load drawing 50 A per line at power factor 0.85 uses 35.33 kW; apparent power is 41.57 kVA and reactive power 21.90 kVAR. Use Tool 5 with your nameplate figures." } },
+        { "@type": "Question", "name": "Why does a 48 amp EV charger need a 60 amp breaker?", "acceptedAnswer": { "@type": "Answer", "text": "Charging runs for 3 hours or more, so it is a continuous load. NEC 210.20(A) requires the breaker to be at least 125% of a continuous load: 48 × 1.25 = 60 A. Read the other way, a standard breaker may carry only 80% of its rating continuously — a 40 A breaker carries 32 A continuous. Tool 6 applies the rule to any load." } },
+        { "@type": "Question", "name": "What voltage drop percentage is acceptable?", "acceptedAnswer": { "@type": "Answer", "text": "NEC informational notes recommend no more than 3% drop on a branch circuit or feeder and 5% total from service to outlet. It is a recommendation for performance, not a code mandate in most cases — but motors and electronics run poorly on low voltage, so most electricians design to 3%." } },
+        { "@type": "Question", "name": "Are these electrical figures exact?", "acceptedAnswer": { "@type": "Answer", "text": "No — they are planning estimates. Ampacities use the NEC Table 310.16 75 °C column (not more than three current-carrying conductors, 30 °C ambient, 75 °C terminations) with no correction for heat, bundling or conduit fill, and voltage drop uses the K method at 75 °C. Real installations must follow your adopted local code and be checked by a licensed electrician." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --accent:#b45309; --accent-dark:#92400e;
+    --tint:#fffbeb; --tint-line:#fde68a; --stat:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55;font-size:16px}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .brand{font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+  .brand svg{flex:none}
+  nav a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;padding:8px 10px;border-radius:8px}
+  nav a.nl:hover{color:var(--accent);background:var(--tint)}
+  header.hero{padding:34px 0 8px}
+  header.hero h1{font-size:2rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+  header.hero p{color:var(--muted);max-width:72ch;margin:0 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600;color:var(--muted)}
+  .chip b{color:var(--accent-dark)}
+  .start{margin:14px 0 0;font-size:1rem}
+  .start a{font-weight:700}
+  section{padding:26px 0 6px;scroll-margin-top:84px}
+  #top{scroll-margin-top:84px}
+  h2.sec{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+  p.secsub{color:var(--muted);margin:0 0 18px;max-width:75ch}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .tool{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.04);scroll-margin-top:84px}
+  .tool-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+  .icon{flex:none;width:44px;height:44px;border-radius:10px;background:var(--tint);border:1px solid var(--tint-line);display:flex;align-items:center;justify-content:center}
+  .tool-head h3{margin:0;font-size:1.12rem;line-height:1.25}
+  .tool-head p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  .field label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:1rem;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .field.full{grid-column:1 / -1}
+  .check{display:flex;align-items:center;gap:8px;font-size:.92rem;font-weight:600;color:var(--muted)}
+  .check input{width:1.1rem;height:1.1rem;accent-color:var(--accent)}
+  .result{margin-top:16px;background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:16px}
+  .result .big-label{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+  .result .big{font-size:2.1rem;font-weight:800;line-height:1.1;color:var(--accent-dark);margin:2px 0 12px}
+  .result .big small{font-size:1rem;font-weight:700;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stat{background:var(--stat);border:1px solid var(--tint-line);border-radius:9px;padding:8px 10px}
+  .stat .v{font-size:1.08rem;font-weight:800}
+  .stat .k{font-size:.76rem;color:var(--muted);font-weight:600}
+  .formula{margin:12px 0 0;font-size:.85rem;color:var(--muted)}
+  .formula code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.82rem;color:var(--ink)}
+  .help{margin:10px 0 0;font-size:.87rem;color:var(--muted)}
+  .help b{color:var(--accent-dark)}
+  .guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:16px}
+  .guide h3{margin:0 0 8px;font-size:1.2rem}
+  .guide p{color:var(--muted);margin:0 0 10px}
+  .guide p:last-child{margin-bottom:0}
+  .worked{background:var(--tint);border:1px solid var(--tint-line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:.95rem}
+  .worked b{color:var(--accent-dark)}
+  .cta{margin-top:12px}
+  .cta a{font-weight:700}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;flex:none}
+  details[open ] summary::after{content:"–"}
+  details .ans{padding:0 16px 16px;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600;font-size:.93rem;min-height:2.25rem;display:inline-flex;align-items:center}
+  .links a:hover{border-color:var(--accent);background:var(--tint)}
+  .trust{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .trust .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .trust h3{margin:0 0 8px;font-size:1.05rem}
+  .trust p{margin:0;color:var(--muted);font-size:.93rem}
+  table.ref{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.93rem}
+  .ref-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.ref th,table.ref td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+  table.ref th{background:var(--tint);color:var(--accent-dark)}
+  table.ref tr:last-child td{border-bottom:0}
+  footer{margin-top:34px;border-top:1px solid var(--line);background:#fff;padding:22px 0 30px}
+  footer p{margin:0 0 6px;color:var(--muted);font-size:.9rem}
+  footer p strong{color:var(--ink)}
+  @media (max-width:760px){
+    .grid,.trust{grid-template-columns:1fr}
+    header.hero h1{font-size:1.6rem}
+    .result .big{font-size:1.8rem}
+    nav a.nl{padding:8px 6px;font-size:.86rem}
+  }
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg>
+      Electrical Calculators
+    </a>
+    <a class="nl" href="#tools">Calculators</a>
+    <a class="nl" href="#guides">Guides</a>
+    <a class="nl" href="#faq">FAQ</a>
+    <a class="nl" href="#about">About</a>
+  </div>
+</nav>
+<div class="wrap" id="top">
+  <header class="hero">
+    <h1>Electrical Calculators — Voltage Drop, Wire Size &amp; Amps to Watts (Free)</h1>
+    <p>Six free electrical calculators: a voltage drop calculator, a wire size calculator that checks both ampacity and distance, an amps-to-watts converter, an Ohm's law calculator, a three-phase power calculator, and a breaker size calculator using the 125% continuous-load rule. Every figure is a planning estimate from published NEC tables — a licensed electrician and your local code govern any real installation.</p>
+    <div class="chips" aria-label="Figures used by all calculators">
+      <span class="chip">Voltage drop = <b>2 × K × I × L ÷ CM</b></span>
+      <span class="chip">K = <b>12.9 copper · 21.2 aluminum</b></span>
+      <span class="chip">Continuous load × <b>1.25</b> for breaker</span>
+      <span class="chip">Free · No sign-up · Runs in your browser</span>
+    </div>
+    <p class="start">Start here: <a href="#tool-drop">Tool 1 — Voltage Drop Calculator</a> — enter your wire size, amps and run length to see how many volts you lose.</p>
+    <p>Wire maths has two separate checks that are often confused. Ampacity (NEC Table 310.16) asks whether the wire can carry the current without overheating — the 75&nbsp;°C column is used here, assuming not more than three current-carrying conductors at 30&nbsp;°C ambient and 75&nbsp;°C terminations. Voltage drop asks whether enough voltage survives the trip: VD = 2 × K × I × L ÷ CM for single-phase, with conductor area CM from NEC Chapter 9 Table 8 and K = 12.9 for copper, 21.2 for aluminum at 75&nbsp;°C. A wire can pass one check and fail the other on a long run, which is why Tool 2 checks both. Every tool below shows its formula.</p>
+  </header>
+
+  <section id="tools">
+    <h2 class="sec">The six electrical calculators</h2>
+    <p class="secsub">All six run entirely in your browser. Defaults are worked examples — replace them with your load, distance and voltage.</p>
+    <div class="grid">
+
+    <article class="tool" id="tool-drop">
+      <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"><path d="M3 6h6l3 12 3-8h6"/></svg></div>
+      <div><h3>1. Voltage Drop Calculator</h3><p>Volts lost over a wire run, and the voltage left at the load.</p></div></div>
+      <div class="fields">
+        <div class="field"><label for="t1-volts">Source voltage (V)</label><input id="t1-volts" type="number" inputmode="decimal" min="0" step="any" value="120"></div>
+        <div class="field"><label for="t1-amps">Load current (amps)</label><input id="t1-amps" type="number" inputmode="decimal" min="0" step="any" value="16"></div>
+        <div class="field"><label for="t1-length">One-way length (feet)</label><input id="t1-length" type="number" inputmode="decimal" min="0" step="any" value="75"></div>
+        <div class="field"><label for="t1-awg">Wire size (AWG)</label><select id="t1-awg"></select></div>
+        <div class="field"><label for="t1-material">Material</label><select id="t1-material"><option value="cu" selected>Copper</option><option value="al">Aluminum</option></select></div>
+        <div class="field"><label for="t1-phase">Circuit</label><select id="t1-phase"><option value="1" selected>Single-phase / DC</option><option value="3">Three-phase</option></select></div>
+      </div>
+      <div class="result"><div class="big-label">Voltage drop</div><div class="big" id="t1-drop">4.74 <small>V</small></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="t1-pct">3.95%</div><div class="k">Drop as % of source</div></div>
+        <div class="stat"><div class="v" id="t1-end">115.26 V</div><div class="k">Voltage at the load</div></div>
+        <div class="stat"><div class="v" id="t1-maxrun">56.9 ft</div><div class="k">Max run for 3% drop</div></div>
+        <div class="stat"><div class="v" id="t1-verdict">Over 3%, under 5%</div><div class="k">Vs 3% recommendation</div></div>
+      </div></div>
+      <p class="formula">Formula: <code>VD = 2 × K × I × L ÷ CM</code> single-phase, <code>1.732 × K × I × L ÷ CM</code> three-phase. L is one-way; the 2 already counts the return wire. NEC informational notes recommend ≤3% on a branch circuit, ≤5% total.</p>
+    </article>
+
+    <article class="tool" id="tool-wire">
+      <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5L20 19M8.5 16.5L20 5"/></svg></div>
+      <div><h3>2. Wire Size Calculator</h3><p>Smallest AWG that carries your amps and keeps drop in limit.</p></div></div>
+      <div class="fields">
+        <div class="field"><label for="t2-amps">Load current (amps)</label><input id="t2-amps" type="number" inputmode="decimal" min="0" step="any" value="40"></div>
+        <div class="field"><label for="t2-length">One-way length (feet)</label><input id="t2-length" type="number" inputmode="decimal" min="0" step="any" value="100"></div>
+        <div class="field"><label for="t2-volts">Voltage (V)</label><input id="t2-volts" type="number" inputmode="decimal" min="0" step="any" value="240"></div>
+        <div class="field"><label for="t2-maxdrop">Max voltage drop (%)</label><input id="t2-maxdrop" type="number" inputmode="decimal" min="0" step="any" value="3"></div>
+        <div class="field"><label for="t2-material">Material</label><select id="t2-material"><option value="cu" selected>Copper</option><option value="al">Aluminum</option></select></div>
+        <div class="field"><label for="t2-phase">Circuit</label><select id="t2-phase"><option value="1" selected>Single-phase / DC</option><option value="3">Three-phase</option></select></div>
+        <div class="field full check"><input id="t2-continuous" type="checkbox" checked><label for="t2-continuous">Continuous load (runs 3+ hours — apply 125% rule)</label></div>
+      </div>
+      <div class="result"><div class="big-label">Recommended wire size</div><div class="big" id="t2-size">8 <small>AWG copper</small></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="t2-ampacity">50 A</div><div class="k">Ampacity (310.16, 75 °C)</div></div>
+        <div class="stat"><div class="v" id="t2-drop">6.25 V · 2.60%</div><div class="k">Voltage drop on this run</div></div>
+        <div class="stat"><div class="v" id="t2-design">50.0 A</div><div class="k">Design current</div></div>
+        <div class="stat"><div class="v" id="t2-breaker">50 A</div><div class="k">Breaker (next standard)</div></div>
+      </div></div>
+      <p class="formula">Checks <code>ampacity ≥ design current</code> (NEC Table 310.16, 75&nbsp;°C column, small-conductor breaker caps of 240.4(D) applied) and <code>CM ≥ 2 × K × I × L ÷ allowed VD</code>. No correction for heat, bundling or conduit fill — an electrician applies those.</p>
+    </article>
+
+    <article class="tool" id="tool-ampswatts">
+      <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13.5H11L9.5 22 19 10h-6.5L13 2z"/></svg></div>
+      <div><h3>3. Amps ↔ Watts Converter</h3><p>Convert between watts and amps for DC, single or three-phase.</p></div></div>
+      <div class="fields">
+        <div class="field"><label for="t3-mode">Convert</label><select id="t3-mode"><option value="w2a" selected>Watts → Amps</option><option value="a2w">Amps → Watts</option></select></div>
+        <div class="field"><label for="t3-value" id="t3-value-label">Power (watts)</label><input id="t3-value" type="number" inputmode="decimal" min="0" step="any" value="1500"></div>
+        <div class="field"><label for="t3-volts">Voltage (V)</label><input id="t3-volts" type="number" inputmode="decimal" min="0" step="any" value="120"></div>
+        <div class="field"><label for="t3-system">System</label><select id="t3-system"><option value="dc">DC</option><option value="1" selected>Single-phase AC</option><option value="3">Three-phase AC</option></select></div>
+        <div class="field"><label for="t3-pf">Power factor (AC)</label><input id="t3-pf" type="number" inputmode="decimal" min="0" max="1" step="any" value="1"></div>
+      </div>
+      <div class="result"><div class="big-label" id="t3-big-label">Current</div><div class="big" id="t3-result">12.50 <small>A</small></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="t3-kw">1.50 kW</div><div class="k">Real power</div></div>
+        <div class="stat"><div class="v" id="t3-kva">1.50 kVA</div><div class="k">Apparent power</div></div>
+        <div class="stat"><div class="v" id="t3-hp">2.01 hp</div><div class="k">Horsepower (745.7 W/hp)</div></div>
+        <div class="stat"><div class="v" id="t3-amps">12.50 A</div><div class="k">Current</div></div>
+      </div></div>
+      <p class="formula">Formulas: DC <code>A = W ÷ V</code>; single-phase <code>A = W ÷ (V × PF)</code>; three-phase <code>A = W ÷ (1.732 × V × PF)</code> with V line-to-line. Heaters and lights are PF 1; motors are typically 0.8–0.9.</p>
+    </article>
+
+    <article class="tool" id="tool-ohm">
+      <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"><path d="M12 3a7 7 0 1 0 4.9 12L12 21l-4.9-6A7 7 0 0 1 12 3z"/></svg></div>
+      <div><h3>4. Ohm's Law Calculator</h3><p>Volts, amps, ohms and watts — any two give the other two.</p></div></div>
+      <div class="fields">
+        <div class="field full"><label for="t4-mode">I know</label><select id="t4-mode">
+          <option value="VR" selected>Volts + Ohms</option><option value="VI">Volts + Amps</option>
+          <option value="IR">Amps + Ohms</option><option value="VP">Volts + Watts</option>
+          <option value="IP">Amps + Watts</option><option value="RP">Ohms + Watts</option></select></div>
+        <div class="field"><label for="t4-a" id="t4-a-label">Voltage (V)</label><input id="t4-a" type="number" inputmode="decimal" min="0" step="any" value="120"></div>
+        <div class="field"><label for="t4-b" id="t4-b-label">Resistance (Ω)</label><input id="t4-b" type="number" inputmode="decimal" min="0" step="any" value="9.6"></div>
+      </div>
+      <div class="result"><div class="big-label" id="t4-big-label">Current</div><div class="big" id="t4-result">12.50 <small>A</small></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="t4-v">120.00 V</div><div class="k">Voltage</div></div>
+        <div class="stat"><div class="v" id="t4-i">12.50 A</div><div class="k">Current</div></div>
+        <div class="stat"><div class="v" id="t4-r">9.60 Ω</div><div class="k">Resistance</div></div>
+        <div class="stat"><div class="v" id="t4-p">1,500.00 W</div><div class="k">Power</div></div>
+      </div></div>
+      <p class="formula">Formulas: <code>V = I × R</code>, <code>P = V × I = V² ÷ R = I² × R</code>. The default is a 1,500 W heater on 120 V: 12.5 A through 9.6 Ω. Resistive loads only — motors also draw reactive current.</p>
+    </article>
+
+    <article class="tool" id="tool-3phase">
+      <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"><path d="M3 12c3-6 6-6 9 0s6 6 9 0M3 18c3-6 6-6 9 0s6 6 9 0" opacity=".55"/><path d="M3 6c3-6 6-6 9 0s6 6 9 0"/></svg></div>
+      <div><h3>5. Three-Phase Power Calculator</h3><p>kW, kVA and kVAR from line voltage, line current and PF.</p></div></div>
+      <div class="fields">
+        <div class="field"><label for="t5-volts">Line-to-line voltage (V)</label><input id="t5-volts" type="number" inputmode="decimal" min="0" step="any" value="480"></div>
+        <div class="field"><label for="t5-amps">Line current (amps)</label><input id="t5-amps" type="number" inputmode="decimal" min="0" step="any" value="50"></div>
+        <div class="field"><label for="t5-pf">Power factor</label><input id="t5-pf" type="number" inputmode="decimal" min="0" max="1" step="any" value="0.85"></div>
+      </div>
+      <div class="result"><div class="big-label">Real power</div><div class="big" id="t5-kw">35.33 <small>kW</small></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="t5-kva">41.57 kVA</div><div class="k">Apparent power</div></div>
+        <div class="stat"><div class="v" id="t5-kvar">21.90 kVAR</div><div class="k">Reactive power</div></div>
+        <div class="stat"><div class="v" id="t5-hp">47.38 hp</div><div class="k">Horsepower equivalent</div></div>
+        <div class="stat"><div class="v" id="t5-angle">31.8°</div><div class="k">Phase angle (arccos PF)</div></div>
+      </div></div>
+      <p class="formula">Formulas: <code>kVA = 1.732 × V × I ÷ 1,000</code>, <code>kW = kVA × PF</code>, <code>kVAR = kVA × sin(arccos PF)</code>. Transformers and cables are sized on kVA; energy bills are charged on kW.</p>
+    </article>
+
+    <article class="tool" id="tool-breaker">
+      <div class="tool-head"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M12 7v5M9.5 16.5h5"/></svg></div>
+      <div><h3>6. Breaker Size &amp; Continuous Load Calculator</h3><p>The 125% rule: breaker rating from continuous + other load.</p></div></div>
+      <div class="fields">
+        <div class="field"><label for="t6-cont">Continuous load (amps, 3+ hrs)</label><input id="t6-cont" type="number" inputmode="decimal" min="0" step="any" value="32"></div>
+        <div class="field"><label for="t6-noncont">Non-continuous load (amps)</label><input id="t6-noncont" type="number" inputmode="decimal" min="0" step="any" value="0"></div>
+        <div class="field"><label for="t6-volts">Voltage (V)</label><input id="t6-volts" type="number" inputmode="decimal" min="0" step="any" value="240"></div>
+      </div>
+      <div class="result"><div class="big-label">Minimum standard breaker</div><div class="big" id="t6-breaker">40 <small>A</small></div>
+      <div class="stats">
+        <div class="stat"><div class="v" id="t6-design">40.0 A</div><div class="k">Design current (125% rule)</div></div>
+        <div class="stat"><div class="v" id="t6-maxcont">32.0 A</div><div class="k">Max continuous on this breaker</div></div>
+        <div class="stat"><div class="v" id="t6-watts">7,680 W</div><div class="k">Continuous watts at your voltage</div></div>
+        <div class="stat"><div class="v" id="t6-maxwatts">9,600 W</div><div class="k">Breaker rating in watts</div></div>
+      </div></div>
+      <p class="formula">Formula: <code>design = 1.25 × continuous + 1.00 × non-continuous</code> (NEC 210.20(A)), rounded up to a standard rating in 240.6(A). Same rule read backwards: a standard breaker carries 80% of its rating continuously — the default 32 A EV charger needs a 40 A breaker.</p>
+    </article>
+    </div>
+  </section>
+
+  <section id="guides">
+    <h2 class="sec">Electrical guides</h2>
+    <p class="secsub">Three worked examples behind the calculators — every number below is recomputed from the same formulas the tools use.</p>
+
+    <article class="guide">
+      <h3>Guide 1 — Why a long 12 AWG run starves a 120 V load</h3>
+      <p>Voltage drop is worst exactly where people notice it least in planning: low voltage, modest wire, long distance. A 20 A load 75 feet from the panel on 12 AWG copper loses VD = 2 × 12.9 × 20 × 75 ÷ 6,530 = <b>5.93 V</b> — that is <b>4.94%</b> of 120 V, leaving about 114.1 V at the outlet. Stepping up one size to 10 AWG (10,380 circular mils) cuts the loss to <b>3.73 V (3.11%)</b>, and the same load on a 240 V circuit would lose the same volts but half the percentage. Two habits prevent most drop problems: measure the one-way length honestly (the formula already counts the return), and use the actual load current, not the breaker rating — a 16 A load on that same 75 ft of 12 AWG drops 4.74 V (3.95%), which is Tool 1's default.</p>
+      <p class="worked"><b>Worked example:</b> 20 A · 75 ft · 120 V · copper — 12 AWG drops 5.93 V (4.94%); 10 AWG drops 3.73 V (3.11%). NEC informational notes recommend ≤3% per branch circuit and ≤5% total.</p>
+      <p class="cta"><a href="#tool-drop">Check your own run in Tool 1 →</a></p>
+    </article>
+
+    <article class="guide">
+      <h3>Guide 2 — The 80% breaker rule, explained with an EV charger</h3>
+      <p>Any load that runs at maximum current for three hours or more is "continuous" in NEC terms, and standard breakers are only listed to carry 80% of their rating that long. The code states it from the load side — breaker and wire must be rated at least 125% of the continuous load (210.19(A)(1) and 210.20(A)) — but it is the same arithmetic: 1 ÷ 1.25 = 0.80. That is why EV chargers are sold in pairs of numbers: a charger that delivers 32 A needs a 40 A breaker, and a 48 A charger needs a 60 A breaker and wire with at least 60 A ampacity. It is also why a 20 A kitchen circuit is really a 16 A circuit for anything that runs all afternoon, like a space heater: 16 A × 120 V = 1,920 W continuous, not 2,400 W. Non-continuous loads on the same circuit are added at 100%, not 125%.</p>
+      <p class="worked"><b>Worked example:</b> 48 A continuous × 1.25 = 60 A breaker; at 240 V that charger delivers 48 × 240 = 11,520 W. A 32 A charger: 32 × 1.25 = 40 A breaker, 7,680 W.</p>
+      <p class="cta"><a href="#tool-breaker">Size a breaker in Tool 6 →</a></p>
+    </article>
+
+    <article class="guide">
+      <h3>Guide 3 — kW vs kVA: reading a three-phase nameplate</h3>
+      <p>Three-phase power has one extra factor and one common trap. The factor is √3 ≈ 1.732, which appears because line-to-line voltage is √3 times the phase voltage: real power P = 1.732 × V × I × PF. The trap is mixing the two voltages — use 480 V (line-to-line) with 1.732, or 277 V (line-to-neutral) with 3, never 480 with 3. Leave the power factor out and you get apparent power in kVA, which is what transformers, generators and cables must be sized for; multiply by PF and you get kW, the power that does work and shows on the energy bill. The gap between them is reactive power in kVAR. Going the other way, a 10 kW load on a 400 V three-phase supply at PF 0.85 draws I = 10,000 ÷ (1.732 × 400 × 0.85) = <b>16.98 A</b> per line — not the 25 A a single-phase guess would give.</p>
+      <p class="worked"><b>Worked example:</b> 480 V · 50 A · PF 0.85 → kVA = 1.732 × 480 × 50 ÷ 1,000 = 41.57 kVA; kW = 41.57 × 0.85 = 35.33 kW; kVAR = 21.90.</p>
+      <p class="cta"><a href="#tool-3phase">Run your nameplate figures in Tool 5 →</a></p>
+    </article>
+  </section>
+
+  <section id="reference">
+    <h2 class="sec">Wire size reference (NEC tables)</h2>
+    <p class="secsub">Conductor area from NEC Chapter 9 Table 8; ampacity from Table 310.16, 75&nbsp;°C column (≤3 current-carrying conductors, 30&nbsp;°C ambient). Small-conductor breaker caps from 240.4(D). Planning reference only.</p>
+    <div class="ref-scroll"><table class="ref">
+      <thead><tr><th>Size (AWG)</th><th>Area (circular mils)</th><th>Copper ampacity 75&nbsp;°C</th><th>Aluminum ampacity 75&nbsp;°C</th><th>Max breaker (240.4(D))</th></tr></thead>
+      <tbody>
+        <tr><td>14</td><td>4,110</td><td>20 A</td><td>—</td><td>15 A (Cu)</td></tr>
+        <tr><td>12</td><td>6,530</td><td>25 A</td><td>20 A</td><td>20 A (Cu) · 15 A (Al)</td></tr>
+        <tr><td>10</td><td>10,380</td><td>35 A</td><td>30 A</td><td>30 A (Cu) · 25 A (Al)</td></tr>
+        <tr><td>8</td><td>16,510</td><td>50 A</td><td>40 A</td><td>—</td></tr>
+        <tr><td>6</td><td>26,240</td><td>65 A</td><td>50 A</td><td>—</td></tr>
+        <tr><td>4</td><td>41,740</td><td>85 A</td><td>65 A</td><td>—</td></tr>
+        <tr><td>3</td><td>52,620</td><td>100 A</td><td>75 A</td><td>—</td></tr>
+        <tr><td>2</td><td>66,360</td><td>115 A</td><td>90 A</td><td>—</td></tr>
+        <tr><td>1</td><td>83,690</td><td>130 A</td><td>100 A</td><td>—</td></tr>
+        <tr><td>1/0</td><td>105,600</td><td>150 A</td><td>120 A</td><td>—</td></tr>
+        <tr><td>2/0</td><td>133,100</td><td>175 A</td><td>135 A</td><td>—</td></tr>
+        <tr><td>3/0</td><td>167,800</td><td>200 A</td><td>155 A</td><td>—</td></tr>
+        <tr><td>4/0</td><td>211,600</td><td>230 A</td><td>180 A</td><td>—</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="faq">
+    <h2 class="sec">Frequently asked questions</h2>
+    <details><summary>How do I calculate voltage drop?</summary><div class="ans">For a single-phase circuit, VD = 2 × K × I × L ÷ CM, where K is 12.9 for copper or 21.2 for aluminum, I is the load in amps, L is the one-way length in feet and CM is the conductor area in circular mils from NEC Chapter 9 Table 8. Example: 16 A over 75 ft of 12 AWG copper (6,530 CM) on 120 V drops 4.74 V, or 3.95%. Use Tool 1 with your own run.</div></details>
+    <details><summary>What size wire do I need for 40 amps?</summary><div class="ans">It depends on distance and whether the load is continuous. A 40 A continuous load needs a 50 A design current (125% rule), so copper must have at least 50 A ampacity in NEC Table 310.16 (75 °C column) — that is 8 AWG. Over 100 ft at 240 V, 8 AWG also keeps voltage drop to 6.25 V (2.60%), inside the 3% recommendation. Use Tool 2 with your amps and distance.</div></details>
+    <details><summary>How many amps is 1,500 watts?</summary><div class="ans">Amps = watts ÷ (volts × power factor) for single-phase. A 1,500 W heater on 120 V at power factor 1 draws 12.5 A. The same 1,500 W on 240 V draws 6.25 A. Use Tool 3 for DC, single-phase or three-phase.</div></details>
+    <details><summary>What is Ohm's law?</summary><div class="ans">V = I × R: voltage equals current times resistance. Rearranged, I = V ÷ R and R = V ÷ I, and power P = V × I. A 120 V heater drawing 12.5 A has 9.6 ohms of resistance and uses 1,500 W. Tool 4 solves any two values from the other two.</div></details>
+    <details><summary>How do I calculate three-phase power?</summary><div class="ans">Real power P = 1.732 × line-to-line volts × line amps × power factor. A 480 V load drawing 50 A per line at power factor 0.85 uses 35.33 kW; apparent power is 41.57 kVA and reactive power 21.90 kVAR. Use Tool 5 with your nameplate figures.</div></details>
+    <details><summary>Why does a 48 amp EV charger need a 60 amp breaker?</summary><div class="ans">Charging runs for 3 hours or more, so it is a continuous load. NEC 210.20(A) requires the breaker to be at least 125% of a continuous load: 48 × 1.25 = 60 A. Read the other way, a standard breaker may carry only 80% of its rating continuously — a 40 A breaker carries 32 A continuous. Tool 6 applies the rule to any load.</div></details>
+    <details><summary>What voltage drop percentage is acceptable?</summary><div class="ans">NEC informational notes recommend no more than 3% drop on a branch circuit or feeder and 5% total from service to outlet. It is a recommendation for performance, not a code mandate in most cases — but motors and electronics run poorly on low voltage, so most electricians design to 3%.</div></details>
+    <details><summary>Are these electrical figures exact?</summary><div class="ans">No — they are planning estimates. Ampacities use the NEC Table 310.16 75 °C column (not more than three current-carrying conductors, 30 °C ambient, 75 °C terminations) with no correction for heat, bundling or conduit fill, and voltage drop uses the K method at 75 °C. Real installations must follow your adopted local code and be checked by a licensed electrician.</div></details>
+  </section>
+
+  <section id="more">
+    <h2 class="sec">More free calculators</h2>
+    <p class="secsub">The rest of the Activemuse5 tools family — same deal: free, no sign-up, everything runs in your browser.</p>
+    <div class="links">
+      <a href="https://activemuse5.github.io/">Activemuse5 Tools</a>
+      <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a>
+      <a href="https://activemuse5.github.io/gas-heating-bill-calculators/">Gas &amp; Heating Bill Calculators</a>
+      <a href="https://activemuse5.github.io/water-usage-bill-calculators/">Water Usage &amp; Bill Calculators</a>
+      <a href="https://activemuse5.github.io/fuel-cost-mileage-calculators/">Fuel Cost &amp; Mileage Calculators</a>
+      <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a>
+      <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a>
+      <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="sec">About this site</h2>
+    <div class="trust">
+      <div class="box"><h3>About</h3>
+        <p>Electrical Calculators is a free set of six tools built on dual-verified published figures: the K-method voltage-drop formula (VD = 2 × K × I × L ÷ CM single-phase, 1.732 factor three-phase; K = 12.9 copper, 21.2 aluminum at 75&nbsp;°C) with conductor areas from NEC Chapter 9 Table 8; ampacities from NEC Table 310.16 (75&nbsp;°C column) with the small-conductor breaker caps of 240.4(D); the 125% continuous-load rule of NEC 210.19(A)(1) / 210.20(A) with standard breaker ratings from 240.6(A); and the standard power relations P = V × I × PF (single-phase), P = 1.732 × V × I × PF (three-phase), 1 hp = 745.7 W. Results are planning estimates from your inputs — never a substitute for your adopted local code or a licensed electrician.</p>
+        <p><strong>Who runs this site:</strong> This site is part of <a href="https://activemuse5.github.io/">ActiveMuse Tools</a>, a collection of free calculators created and maintained by <strong>Janmesh Kumar</strong>, an individual based in India. Each tool shows the formula it uses, and the formulas and figures are checked against published sources before a tool is published. If you spot a number that looks wrong, corrections are welcome by email at <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>. More about the project: <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a>.</p>
+      </div>
+      <div class="box"><h3>Privacy</h3>
+        <p>These calculators run entirely in your browser; the numbers you type are never sent to us. This site uses Google Analytics (GA4) to understand aggregate visits, and Google AdSense code is present so ads may be shown; Google and its partners may use cookies to serve and personalise ads based on your visits to this and other sites. You can manage ad personalisation at <a href="https://adssettings.google.com">Google Ads Settings</a> and opt out of some third-party vendors at <a href="https://optout.aboutads.info">aboutads.info</a>. See the full <a href="https://activemuse5.github.io/privacy/">Privacy Policy</a>.</p>
+      </div>
+      <div class="box"><h3>Terms</h3>
+        <p>Free to use for personal estimation and planning. Figures are estimates from published tables and your inputs — not electrical design, not code compliance advice, and not a substitute for a licensed electrician or your local inspection authority. Electricity can kill: turn power off and verify before touching any wiring, and have real installations designed and checked by a qualified professional. See the full <a href="https://activemuse5.github.io/terms/">Terms</a>.</p>
+      </div>
+      <div class="box"><h3>Affiliate Disclosure</h3>
+        <p>This site currently contains no affiliate links and earns no commission from any product or service mentioned. If that changes, this disclosure will be updated before any affiliate link appears.</p>
+      </div>
+      <div class="box"><h3>Contact</h3>
+        <p>Corrections and suggestions: <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a>. More about the project: <a href="https://activemuse5.github.io/about/">About ActiveMuse Tools</a> · <a href="https://activemuse5.github.io/contact/">Contact page</a>.</p>
+      </div>
+    </div>
+  </section>
+</div>
+<footer>
+  <div class="wrap">
+    <p><strong>Electrical Calculators</strong> — part of <a href="https://activemuse5.github.io/">ActiveMuse Tools</a> by Janmesh Kumar.</p>
+    <p><a href="https://activemuse5.github.io/about/">About</a> · <a href="https://activemuse5.github.io/privacy/">Privacy</a> · <a href="https://activemuse5.github.io/contact/">Contact</a> · <a href="https://activemuse5.github.io/terms/">Terms</a></p>
+    <p>Planning estimates only — your local code and a licensed electrician govern real installations.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  "use strict";
+  var WIRES=[
+    {awg:"14",cm:4110,cu:20,al:0,capCu:15,capAl:0},
+    {awg:"12",cm:6530,cu:25,al:20,capCu:20,capAl:15},
+    {awg:"10",cm:10380,cu:35,al:30,capCu:30,capAl:25},
+    {awg:"8",cm:16510,cu:50,al:40,capCu:0,capAl:0},
+    {awg:"6",cm:26240,cu:65,al:50,capCu:0,capAl:0},
+    {awg:"4",cm:41740,cu:85,al:65,capCu:0,capAl:0},
+    {awg:"3",cm:52620,cu:100,al:75,capCu:0,capAl:0},
+    {awg:"2",cm:66360,cu:115,al:90,capCu:0,capAl:0},
+    {awg:"1",cm:83690,cu:130,al:100,capCu:0,capAl:0},
+    {awg:"1/0",cm:105600,cu:150,al:120,capCu:0,capAl:0},
+    {awg:"2/0",cm:133100,cu:175,al:135,capCu:0,capAl:0},
+    {awg:"3/0",cm:167800,cu:200,al:155,capCu:0,capAl:0},
+    {awg:"4/0",cm:211600,cu:230,al:180,capCu:0,capAl:0}
+  ];
+  var BREAKERS=[15,20,25,30,35,40,45,50,60,70,80,90,100,110,125,150,175,200,225,250,300,350,400];
+  function $(id){return document.getElementById(id);}
+  function num(id){var v=parseFloat($(id).value);return isFinite(v)?v:NaN;}
+  function fmt(v,d){return v.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d});}
+  function set(id,text){$(id).textContent=text;}
+  function nextBreaker(amps){for(var i=0;i<BREAKERS.length;i++){if(BREAKERS[i]>=amps-1e-9)return BREAKERS[i];}return 0;}
+
+  var awgSel=$("t1-awg");
+  WIRES.forEach(function(w){var o=document.createElement("option");o.value=w.awg;o.textContent=w.awg+" AWG";if(w.awg==="12")o.selected=true;awgSel.appendChild(o);});
+  function wireByAwg(a){for(var i=0;i<WIRES.length;i++){if(WIRES[i].awg===a)return WIRES[i];}return WIRES[1];}
+
+  function tool1(){
+    var V=num("t1-volts"),I=num("t1-amps"),L=num("t1-length");
+    var w=wireByAwg($("t1-awg").value);
+    var K=$("t1-material").value==="al"?21.2:12.9;
+    var mult=$("t1-phase").value==="3"?1.732:2;
+    if(!(V>0&&I>=0&&L>=0)){set("t1-drop","—");["t1-pct","t1-end","t1-maxrun","t1-verdict"].forEach(function(id){set(id,"—");});return;}
+    var vd=mult*K*I*L/w.cm, pct=vd/V*100;
+    $("t1-drop").innerHTML=fmt(vd,2)+' <small>V</small>';
+    set("t1-pct",fmt(pct,2)+"%");
+    set("t1-end",fmt(V-vd,2)+" V");
+    var maxRun=I>0?(0.03*V*w.cm)/(mult*K*I):0;
+    set("t1-maxrun",I>0?fmt(maxRun,1)+" ft":"—");
+    set("t1-verdict",pct<=3?"Within 3%":(pct<=5?"Over 3%, under 5%":"Over 5%"));
+  }
+
+  function tool2(){
+    var I=num("t2-amps"),L=num("t2-length"),V=num("t2-volts"),maxPct=num("t2-maxdrop");
+    var mat=$("t2-material").value, K=mat==="al"?21.2:12.9;
+    var mult=$("t2-phase").value==="3"?1.732:2;
+    var cont=$("t2-continuous").checked;
+    if(!(I>0&&L>=0&&V>0&&maxPct>0)){$("t2-size").textContent="—";["t2-ampacity","t2-drop","t2-design","t2-breaker"].forEach(function(id){set(id,"—");});return;}
+    var design=cont?I*1.25:I;
+    var breaker=nextBreaker(design);
+    var reqCm=mult*K*I*L/(V*maxPct/100);
+    var chosen=null;
+    for(var i=0;i<WIRES.length;i++){
+      var w=WIRES[i], amp=mat==="al"?w.al:w.cu, cap=mat==="al"?w.capAl:w.capCu;
+      if(amp<=0)continue;
+      if(amp<design-1e-9)continue;
+      if(cap>0&&breaker>cap)continue;
+      if(w.cm<reqCm-1e-9)continue;
+      chosen=w;break;
+    }
+    if(!chosen){
+      $("t2-size").innerHTML='Over 4/0 <small>— parallel / larger needed</small>';
+      set("t2-ampacity","—");set("t2-drop","—");
+    }else{
+      var amp2=mat==="al"?chosen.al:chosen.cu;
+      var vd=mult*K*I*L/chosen.cm;
+      $("t2-size").innerHTML=chosen.awg+' <small>AWG '+(mat==="al"?"aluminum":"copper")+'</small>';
+      set("t2-ampacity",amp2+" A");
+      set("t2-drop",fmt(vd,2)+" V · "+fmt(vd/V*100,2)+"%");
+    }
+    set("t2-design",fmt(design,1)+" A");
+    set("t2-breaker",breaker?breaker+" A":"Over 400 A");
+  }
+
+  function tool3(){
+    var mode=$("t3-mode").value, val=num("t3-value"), V=num("t3-volts");
+    var sys=$("t3-system").value, pf=num("t3-pf");
+    if(sys==="dc")pf=1;
+    set("t3-value-label",mode==="w2a"?"Power (watts)":"Current (amps)");
+    if(!(val>=0&&V>0&&pf>0&&pf<=1)){$("t3-result").textContent="—";["t3-kw","t3-kva","t3-hp","t3-amps"].forEach(function(id){set(id,"—");});return;}
+    var factor=sys==="3"?1.732:1;
+    var watts,amps;
+    if(mode==="w2a"){watts=val;amps=watts/(factor*V*pf);}
+    else{amps=val;watts=factor*V*amps*pf;}
+    var kva=factor*V*amps/1000;
+    if(mode==="w2a"){$("t3-result").innerHTML=fmt(amps,2)+' <small>A</small>';set("t3-big-label","Current");}
+    else{$("t3-result").innerHTML=fmt(watts,2)+' <small>W</small>';set("t3-big-label","Real power");}
+    set("t3-kw",fmt(watts/1000,2)+" kW");
+    set("t3-kva",fmt(kva,2)+" kVA");
+    set("t3-hp",fmt(watts/745.7,2)+" hp");
+    set("t3-amps",fmt(amps,2)+" A");
+  }
+
+  var OHM_LABELS={V:"Voltage (V)",I:"Current (A)",R:"Resistance (Ω)",P:"Power (W)"};
+  function tool4(){
+    var mode=$("t4-mode").value, a=num("t4-a"), b=num("t4-b");
+    set("t4-a-label",OHM_LABELS[mode[0]]);
+    set("t4-b-label",OHM_LABELS[mode[1]]);
+    if(!(a>0&&b>0)){$("t4-result").textContent="—";["t4-v","t4-i","t4-r","t4-p"].forEach(function(id){set(id,"—");});return;}
+    var V,I,R,P;
+    if(mode==="VR"){V=a;R=b;I=V/R;P=V*I;}
+    else if(mode==="VI"){V=a;I=b;R=V/I;P=V*I;}
+    else if(mode==="IR"){I=a;R=b;V=I*R;P=V*I;}
+    else if(mode==="VP"){V=a;P=b;I=P/V;R=V/I;}
+    else if(mode==="IP"){I=a;P=b;V=P/I;R=V/I;}
+    else{R=a;P=b;I=Math.sqrt(P/R);V=I*R;}
+    var big={VR:["Current",fmt(I,2)+" <small>A</small>"],VI:["Resistance",fmt(R,2)+" <small>Ω</small>"],
+      IR:["Voltage",fmt(V,2)+" <small>V</small>"],VP:["Current",fmt(I,2)+" <small>A</small>"],
+      IP:["Voltage",fmt(V,2)+" <small>V</small>"],RP:["Current",fmt(I,2)+" <small>A</small>"]}[mode];
+    set("t4-big-label",big[0]);
+    $("t4-result").innerHTML=big[1];
+    set("t4-v",fmt(V,2)+" V");set("t4-i",fmt(I,2)+" A");
+    set("t4-r",fmt(R,2)+" Ω");set("t4-p",fmt(P,2)+" W");
+  }
+
+  function tool5(){
+    var V=num("t5-volts"),I=num("t5-amps"),pf=num("t5-pf");
+    if(!(V>0&&I>=0&&pf>=0&&pf<=1)){$("t5-kw").textContent="—";["t5-kva","t5-kvar","t5-hp","t5-angle"].forEach(function(id){set(id,"—");});return;}
+    var kva=1.732*V*I/1000, kw=kva*pf, kvar=kva*Math.sqrt(1-pf*pf);
+    $("t5-kw").innerHTML=fmt(kw,2)+' <small>kW</small>';
+    set("t5-kva",fmt(kva,2)+" kVA");
+    set("t5-kvar",fmt(kvar,2)+" kVAR");
+    set("t5-hp",fmt(kw*1000/745.7,2)+" hp");
+    set("t5-angle",fmt(Math.acos(pf)*180/Math.PI,1)+"°");
+  }
+
+  function tool6(){
+    var cont=num("t6-cont"),non=num("t6-noncont"),V=num("t6-volts");
+    if(!(cont>=0&&non>=0&&V>0&&(cont+non)>0)){$("t6-breaker").textContent="—";["t6-design","t6-maxcont","t6-watts","t6-maxwatts"].forEach(function(id){set(id,"—");});return;}
+    var design=1.25*cont+non;
+    var breaker=nextBreaker(design);
+    if(breaker){$("t6-breaker").innerHTML=breaker+' <small>A</small>';}
+    else{$("t6-breaker").innerHTML='Over 400 <small>A</small>';}
+    set("t6-design",fmt(design,1)+" A");
+    set("t6-maxcont",breaker?fmt(breaker*0.8,1)+" A":"—");
+    set("t6-watts",fmt(cont*V,0)+" W");
+    set("t6-maxwatts",breaker?fmt(breaker*V,0)+" W":"—");
+  }
+
+  var tools=[tool1,tool2,tool3,tool4,tool5,tool6];
+  function runAll(){tools.forEach(function(f){f();});}
+  document.querySelectorAll("input,select").forEach(function(el){
+    el.addEventListener("input",runAll);
+    el.addEventListener("change",runAll);
+  });
+  runAll();
+})();
+</script>
+</body>
+</html>
