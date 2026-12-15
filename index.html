@@ -192,7 +192,7 @@
         <div class="field"><label for="t1-material">Material</label><select id="t1-material"><option value="cu" selected>Copper</option><option value="al">Aluminum</option></select></div>
         <div class="field"><label for="t1-phase">Circuit</label><select id="t1-phase"><option value="1" selected>Single-phase / DC</option><option value="3">Three-phase</option></select></div>
       </div>
-      <div class="result"><div class="big-label">Voltage drop</div><div class="big" id="t1-drop">4.74 <small>V</small></div>
+      <div class="result" aria-live="polite" aria-atomic="true"><div class="big-label">Voltage drop</div><div class="big" id="t1-drop">4.74 <small>V</small></div>
       <div class="stats">
         <div class="stat"><div class="v" id="t1-pct">3.95%</div><div class="k">Drop as % of source</div></div>
         <div class="stat"><div class="v" id="t1-end">115.26 V</div><div class="k">Voltage at the load</div></div>
@@ -214,7 +214,7 @@
         <div class="field"><label for="t2-phase">Circuit</label><select id="t2-phase"><option value="1" selected>Single-phase / DC</option><option value="3">Three-phase</option></select></div>
         <div class="field full check"><input id="t2-continuous" type="checkbox" checked><label for="t2-continuous">Continuous load (runs 3+ hours — apply 125% rule)</label></div>
       </div>
-      <div class="result"><div class="big-label">Recommended wire size</div><div class="big" id="t2-size">8 <small>AWG copper</small></div>
+      <div class="result" aria-live="polite" aria-atomic="true"><div class="big-label">Recommended wire size</div><div class="big" id="t2-size">8 <small>AWG copper</small></div>
       <div class="stats">
         <div class="stat"><div class="v" id="t2-ampacity">50 A</div><div class="k">Ampacity (310.16, 75 °C)</div></div>
         <div class="stat"><div class="v" id="t2-drop">6.25 V · 2.60%</div><div class="k">Voltage drop on this run</div></div>
@@ -234,7 +234,7 @@
         <div class="field"><label for="t3-system">System</label><select id="t3-system"><option value="dc">DC</option><option value="1" selected>Single-phase AC</option><option value="3">Three-phase AC</option></select></div>
         <div class="field"><label for="t3-pf">Power factor (AC)</label><input id="t3-pf" type="number" inputmode="decimal" min="0" max="1" step="any" value="1"></div>
       </div>
-      <div class="result"><div class="big-label" id="t3-big-label">Current</div><div class="big" id="t3-result">12.50 <small>A</small></div>
+      <div class="result" aria-live="polite" aria-atomic="true"><div class="big-label" id="t3-big-label">Current</div><div class="big" id="t3-result">12.50 <small>A</small></div>
       <div class="stats">
         <div class="stat"><div class="v" id="t3-kw">1.50 kW</div><div class="k">Real power</div></div>
         <div class="stat"><div class="v" id="t3-kva">1.50 kVA</div><div class="k">Apparent power</div></div>
@@ -255,7 +255,7 @@
         <div class="field"><label for="t4-a" id="t4-a-label">Voltage (V)</label><input id="t4-a" type="number" inputmode="decimal" min="0" step="any" value="120"></div>
         <div class="field"><label for="t4-b" id="t4-b-label">Resistance (Ω)</label><input id="t4-b" type="number" inputmode="decimal" min="0" step="any" value="9.6"></div>
       </div>
-      <div class="result"><div class="big-label" id="t4-big-label">Current</div><div class="big" id="t4-result">12.50 <small>A</small></div>
+      <div class="result" aria-live="polite" aria-atomic="true"><div class="big-label" id="t4-big-label">Current</div><div class="big" id="t4-result">12.50 <small>A</small></div>
       <div class="stats">
         <div class="stat"><div class="v" id="t4-v">120.00 V</div><div class="k">Voltage</div></div>
         <div class="stat"><div class="v" id="t4-i">12.50 A</div><div class="k">Current</div></div>
@@ -273,7 +273,7 @@
         <div class="field"><label for="t5-amps">Line current (amps)</label><input id="t5-amps" type="number" inputmode="decimal" min="0" step="any" value="50"></div>
         <div class="field"><label for="t5-pf">Power factor</label><input id="t5-pf" type="number" inputmode="decimal" min="0" max="1" step="any" value="0.85"></div>
       </div>
-      <div class="result"><div class="big-label">Real power</div><div class="big" id="t5-kw">35.33 <small>kW</small></div>
+      <div class="result" aria-live="polite" aria-atomic="true"><div class="big-label">Real power</div><div class="big" id="t5-kw">35.33 <small>kW</small></div>
       <div class="stats">
         <div class="stat"><div class="v" id="t5-kva">41.57 kVA</div><div class="k">Apparent power</div></div>
         <div class="stat"><div class="v" id="t5-kvar">21.90 kVAR</div><div class="k">Reactive power</div></div>
@@ -291,7 +291,7 @@
         <div class="field"><label for="t6-noncont">Non-continuous load (amps)</label><input id="t6-noncont" type="number" inputmode="decimal" min="0" step="any" value="0"></div>
         <div class="field"><label for="t6-volts">Voltage (V)</label><input id="t6-volts" type="number" inputmode="decimal" min="0" step="any" value="240"></div>
       </div>
-      <div class="result"><div class="big-label">Minimum standard breaker</div><div class="big" id="t6-breaker">40 <small>A</small></div>
+      <div class="result" aria-live="polite" aria-atomic="true"><div class="big-label">Minimum standard breaker</div><div class="big" id="t6-breaker">40 <small>A</small></div>
       <div class="stats">
         <div class="stat"><div class="v" id="t6-design">40.0 A</div><div class="k">Design current (125% rule)</div></div>
         <div class="stat"><div class="v" id="t6-maxcont">32.0 A</div><div class="k">Max continuous on this breaker</div></div>
@@ -377,6 +377,7 @@
       <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a>
       <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a>
       <a href="https://activemuse5.github.io/time-card-calculators/">Time Card &amp; Work Hours Calculators</a>
+      <a href="https://activemuse5.github.io/hvac-ac-calculators/">HVAC &amp; AC Calculators</a>
     </div>
   </section>
 
